@@ -1,0 +1,25 @@
+{
+  "name": "my-first-projectt",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tomaschukanya-debug/my-first-projectt.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tomaschukanya-debug/my-first-projectt/issues"
+  },
+  "homepage": "https://github.com/tomaschukanya-debug/my-first-projectt#readme",
+  "keywords": [],
+  "description": "",
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-uglify": "^3.0.2"
+  }
+}
